@@ -1,0 +1,3 @@
+caixa_v12_ufmt_placa vol=150.5 cm3 valid True bb x[-43.1,110.9] y[36.1,87.1] z[18.9,167.0]
+caixa_v12_ufmt_letras vol=151.8 cm3 valid True bb x[-43.1,110.9] y[36.1,87.1] z[18.9,167.0]
+tampa_v12 vol=82.8 cm3 valid True bb x[-43.1,110.9] y[81.1,92.1] z[36.9,149.0]
