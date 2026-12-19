@@ -55,12 +55,13 @@ flowchart LR
 | 0 | Base | MG996R (cabo pelo túnel da nervura) |
 | 1 | Ombro | MG996R |
 | 2 | Cotovelo | MG996R |
-| 3 | Punho (inclinação) | 9 g |
-| 4 | Giro do punho | 9 g |
+| 3 | Giro do punho | 9 g |
+| 4 | Punho (inclinação) | 9 g |
 | 5 | Garra | 9 g |
 
-Os canais 1 a 5 sobem pelo rasgo da tampa. **Atenção:** no firmware, os canais 3 e 4 estão com os papéis
-(inclinação e giro) em ordem diferente da montagem física; ver pendências em [DECISOES.md](../DECISOES.md).
+Os canais 1 a 5 sobem pelo rasgo da tampa. Os canais 3 e 4 seguem a ordem física da montagem
+(motor 4 = giro no canal 3; motor 5 = inclinação no canal 4), que é a ordem do firmware `braco_esp32_ik_v3`. O
+[DECISOES.md](../DECISOES.md) ainda registra essa ordem como pendente; ela não foi testada no braço real.
 
 ## 3. Placa ilhada 5 × 7 cm (18 colunas A–R × 24 linhas, linha 1 = frente)
 
