@@ -4,7 +4,7 @@ from PIL import Image
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
-FONTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'mecanica', 'logo', 'fontes')
+FONTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'mecanica-e-firmware-v1', 'logo', 'fontes')
 
 def _mask_seta():
     from psd_tools import PSDImage

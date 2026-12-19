@@ -19,8 +19,6 @@ __pycache__/
 *.bak
 *~
 *.pdsbak
-.claude/
-CLAUDE.md
 .DS_Store
 Thumbs.db
 *.mp4

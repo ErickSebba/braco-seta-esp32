@@ -4,7 +4,7 @@ Projeto de Erick (UFMT, grupo SETA): braço robótico simples de 6 servos, separ
 "DIY Arduino robot arm" da FABRI, com identidade visual SETA. Este documento registra **o que mudou em cada
 versão e por quê**, para servir de histórico do repositório. Medidas em mm, salvo indicação.
 
-> Fonte de cada decisão: pedidos do Erick no chat, docstrings dos scripts `fontes_cad/caixa/gerar_base_vNN.py`
+> Fonte de cada decisão: pedidos do Erick, docstrings dos scripts `fontes_cad/caixa/gerar_base_vNN.py`
 > e verificações rodadas (interferência, validade de sólido, STL estanque). Onde algo não foi medido, está marcado
 > como **[ESTIMADO]**.
 
@@ -123,7 +123,7 @@ Decisões:
 | OE do PCA | pull-up de 10 kΩ para 3V3 | saídas desligadas durante o boot |
 | Pinos | SDA = D21, SCL = D22, OE = D4, VCC → 3V3, V+ → VIN | `D1` é TX da serial no ESP32, evitar |
 | Montagem | placa ilhada soldada | melhor que jumpers soltos |
-| Jack P4 de painel (3 pinos) | ver `mecanica/base_nova/v12/imagens` e o desenho da placa | resposta sobre quais pinos soldar foi dada no chat |
+| Jack P4 de painel (3 pinos) | ver `mecanica/base_nova/v12/imagens` e o desenho da placa | pinagem a confirmar com multímetro; ver `docs/CIRCUITO.md` |
 
 Observação sobre a P4 com 3 pinos: dois contatos são do positivo/negativo e o terceiro é o contato de chaveamento do
 jack; a ligação usada está no desenho de montagem. **Conferir com multímetro antes de ligar** (a pinagem varia por fabricante).

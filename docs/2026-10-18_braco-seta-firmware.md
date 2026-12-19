@@ -1,6 +1,6 @@
 # Braço SETA (ESP32 / ESP8266) — documentação completa do firmware e da página
 
-> Documento de passagem para continuar os **testes de código e de componentes** em outro chat.
+> Documento de passagem para continuar os **testes de código e de componentes**.
 > Contém: o que existe, como cada parte funciona, ligações, como gravar, estado dos testes,
 > um roteiro de diagnóstico e, no final, **o código completo de todos os arquivos**.
 > Os mesmos arquivos estão no zip `firmware_completo.zip` (três pastas de sketch prontas para o Arduino IDE).

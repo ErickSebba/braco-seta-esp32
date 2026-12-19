@@ -1,16 +1,18 @@
 """Logos vetorizados (potrace) -> poligonos shapely (x para a direita, y para cima), largura 1."""
-import numpy as np, potrace
+import os, numpy as np, potrace
 from PIL import Image
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
+FONTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'mecanica-e-firmware-v1', 'logo', 'fontes')
+
 def _mask_seta():
     from psd_tools import PSDImage
-    img = PSDImage.open('/root/.claude/uploads/0d7e4600-68fb-595c-96fc-6cb3d7417838/a531b824-SETA_Logo-01.psd').composite().convert('RGBA')
+    img = PSDImage.open(os.path.join(FONTES, 'SETA_Logo-01.psd')).composite().convert('RGBA')
     a = np.array(img).astype(float); ink = ((a[..., 2] - a[..., 0]) > 40) & (a[..., 3] > 127)
     return ink
 def _mask_ufmt():
-    im = Image.open('/root/.claude/uploads/0d7e4600-68fb-595c-96fc-6cb3d7417838/ad0d44e2-image.png').convert('RGBA')
+    im = Image.open(os.path.join(FONTES, 'ufmt-logo.png')).convert('RGBA')
     im = im.resize((im.width*6, im.height*6), Image.LANCZOS)
     a = np.array(im).astype(float); ink = ((a[..., 2] - a[..., 0]) > 60) & (a[..., 3] > 127)
     return ink
