@@ -35,4 +35,9 @@ Thumbs.db
 *ufmt_logo*.svg
 *.zip
 !logo/SETA Logo Design File.zip
-docs/*.md
+
+# Temporários de CAD e logs soltos (os logs de verificação em fontes_cad/logs ficam versionados)
+*.f3d.bak
+*.tmp
+*.log
+!fontes_cad/logs/*.log
