@@ -33,6 +33,12 @@ Cada versão é um commit com tag anotada. As pastas ficam em `mecanica-e-firmwa
 
 O histórico completo de decisões, versão por versão, está em [DECISOES.md](DECISOES.md).
 
+## Documentação
+
+- [DECISOES.md](DECISOES.md): o que mudou em cada versão e por quê, decisões elétricas e de impressão, pendências.
+- [docs/CIRCUITO.md](docs/CIRCUITO.md): montagem elétrica da v13 (diagrama, ligações, mapa da placa ilhada, cuidados e checklist antes de ligar).
+- [docs/2026-10-18_braco-seta-firmware.md](docs/2026-10-18_braco-seta-firmware.md): documentação completa do firmware e da página.
+
 ## Lista de materiais (BOM)
 
 Itens citados no [DECISOES.md](DECISOES.md); quantidades não registradas lá não foram preenchidas.
@@ -41,7 +47,7 @@ Itens citados no [DECISOES.md](DECISOES.md); quantidades não registradas lá n�
 |---|---|
 | ESP32 DevKit | USB-C voltado para a parede traseira da caixa |
 | Driver de servos PCA9685 | bolso de 63,5 × 26,5 mm na v13 |
-| Servos MG996R | braço de 6 servos; o da cintura vai preso por nervuras na caixa |
+| Servos: 3 × MG996R (canais 0 a 2) e 3 × micro servo 9 g (canais 3 a 5) | o da cintura vai preso por nervuras na caixa; ver [docs/CIRCUITO.md](docs/CIRCUITO.md) |
 | Regulador XL4015 (step-down) | ajustar para 6,0 V **antes** de ligar os servos |
 | Fonte chaveada 12 V / 3 A | plugue 5,5 × 2,1 mm |
 | Jack P4 de painel com rosca | furo Ø11 na v13 |
@@ -138,7 +144,7 @@ Se algo não funcionar, os sketches de `testes_braco_esp32/testes/` isolam cada 
 | `firmware-v2-v3-e-testes/tema_seta/` | páginas com a identidade visual SETA |
 | `firmware-v2-v3-e-testes/BraçoEsp/firmware/` | firmwares anteriores, versão para ESP8266 e a pasta `pc_camera` |
 | `fontes_cad/` | scripts CadQuery que geram a caixa e a montagem, e logs de verificação |
-| `docs/` | documentação do firmware e histórico |
+| `docs/` | documentação do firmware, circuito da v13 e histórico |
 | `DECISOES.md` | o que mudou em cada versão e por quê |
 
 A mecânica parte do braço "DIY Arduino Robot Arm" (FABRI creator), cujo modelo não é distribuído aqui.
