@@ -149,9 +149,12 @@ Cinemática (`kin.h`): deslocamento do ombro 13,8 mm, altura do ombro 97,5 mm, b
 punho até o centro dos dedos 119,2; cinemática inversa com cotovelo para cima e garra sempre para baixo;
 calibração por `q = qA + k·(s − sA)`.
 
-**Problema conhecido:** os motores 4 e 5 estão numerados em ordem diferente no firmware (canal 3 = inclinação,
-canal 4 = giro) e na montagem física (giro vem antes da inclinação). A calibração padrão **não é calibração real**.
-Ainda não corrigido: a troca da ordem dos canais no firmware foi oferecida, mas o Erick não pediu.
+**Ordem dos canais (corrigida na v3 do firmware):** nas versões v1 e v2 os motores 4 e 5 estavam numerados em ordem
+diferente da montagem física (canal 3 = inclinação, canal 4 = giro, mas na montagem o giro vem antes da inclinação).
+O `braco_esp32_ik_v3` já usa a ordem física, motor N no canal N-1: 0 base, 1 ombro, 2 cotovelo, **3 giro do punho**,
+**4 inclinação do punho**, 5 garra. A ordem das linhas da tabela `CFG` não mudou (o resto do código usa `J_PUNHO = 3`
+e `J_GIRO = 4`); só a coluna do canal. **Ainda não testado no braço real**, e a calibração padrão **não é calibração
+real**. A tabela de servos em `docs/CIRCUITO.md` segue essa mesma ordem.
 
 ## 5. Pendências e valores a confirmar `[MEDIR]`
 
@@ -162,7 +165,7 @@ Ainda não corrigido: a troca da ordem dos canais no firmware foi oferecida, mas
 5. Espessura de painel da chave (1,5 mm assumido).
 6. Pinos do ESP32 DevKit com fileiras a 25,4 mm (conferir com a placa).
 7. Imprimir a v13, montar e testar; só então testar o firmware com o braço.
-8. Firmware: corrigir a ordem dos canais dos motores 4 e 5 e calibrar de verdade.
+8. Firmware: confirmar no braço real a ordem dos canais dos motores 4 e 5 (já corrigida na v3) e calibrar de verdade.
 9. Documento do Fusion **não foi salvo** (só uma vez, na v8, a pedido).
 
 ## 6. Como regenerar

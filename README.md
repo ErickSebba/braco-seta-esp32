@@ -154,6 +154,6 @@ A mecânica parte do braço "DIY Arduino Robot Arm" (FABRI creator), cujo modelo
 1. **Imprimir a v13, montar e testar**; só então testar o firmware com o braço.
 2. Medir (marcados `[MEDIR]` no script): espaçamento dos furos do PCA (55,9 × 19) e da placa ilhada 5 × 7 (65 × 45), ambos estimados; posição dos furos do XL4015 (~8 mm da ponta); diâmetro e profundidade do inserto M3; diâmetro externo real do fio (2,3 mm assumido); diâmetro do anel de PTFE; altura da pilha ESP + placa para o USB-C; espessura de painel da chave (1,5 mm assumida); pinos do ESP32 DevKit (fileiras a 25,4 mm).
 3. Calibrar o braço de verdade: a calibração padrão **não é calibração real**.
-4. O `DECISOES.md` registra a ordem dos canais dos motores 4 e 5 como não corrigida, mas a pasta
-   `braco_esp32_ik_v3` já traz os canais na ordem física. Confirmar no braço real.
+4. A ordem dos canais dos motores 4 e 5 já está na ordem física na pasta `braco_esp32_ik_v3`
+   (canal 3 = giro, canal 4 = inclinação). Confirmar no braço real.
 5. O documento do Fusion não foi salvo (só uma vez, na v8).
